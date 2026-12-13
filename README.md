@@ -50,6 +50,7 @@ Apache Doris, PostgreSQL ve SQL Server'a aynı 20 milyon satır yükleniyor, alt
 |---|---|
 | **[SQL Server 2025 başucu kitabı](https://github.com/dmcteknoloji/sql-server-2025-kitap)** | Türkçe. Kod örnekleri, errata ve okur [tartışmaları](https://github.com/dmcteknoloji/sql-server-2025-kitap/discussions). |
 | **[SQL Server 2025 geliştirici kitabı](https://github.com/dmcteknoloji/sql-server-2025-gelistirici-kitabi)** | Yazılımcılar için, Türkçe ve İngilizce. |
+| **[SQL Server Query Store başucu rehberi](https://github.com/dmcteknoloji/sql-server-query-store-basucu-rehberi)** | Ücretsiz PDF, Türkçe ve İngilizce. SQL Server 2019, 2022 ve 2025 üzerinde ölçüldü. |
 | **[Yapay Zeka Ne Zaman Yanılır?](https://github.com/dmcteknoloji/yapay-zeka-ne-zaman-yanilir)** <sub>yayına hazırlanıyor</sub> | Kitaptaki 29 ölçümün ham verisi ve betikleri. Her ölçümün cetveli, ölçüm yapılmadan önce yazıldı. |
 
 ## Blogdan son yazılar
